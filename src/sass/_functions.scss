@@ -6,7 +6,7 @@
 @use "sass:string";
 
 @function cache-bust-url($url) {
-  @each $e in ".jpg", ".png", ".svg", ".webp", ".woff", ".woff2" {
+  @each $e in ".avif", ".jpg", ".png", ".svg", ".webp", ".woff", ".woff2" {
     $i: string.length($url) - string.length($e) + 1;
 
     @if string.slice($url, $i) == $e {

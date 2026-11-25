@@ -1,0 +1,98 @@
+// Copyright (C) Damien Dart, <damiendart@pobox.com>.
+// This file is distributed under the MIT licence. For more information,
+// please refer to the accompanying "LICENCE" file.
+
+@use "../variables";
+@use "../functions";
+
+.paper {
+  --base-highlight: transparent;
+  --paper-background-colour: var(--sticky-note-yellow);
+  --paper-background-rotation: -0.5deg;
+
+  background: none;
+  color: variables.$colour-base-black;
+  position: relative;
+
+  :where(a) {
+    color: inherit;
+  }
+
+  &::before,
+  &::after {
+    background: var(--paper-background-colour);
+    content: "";
+    height: 100%;
+    left: 0;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    transform: rotate(calc(var(--paper-background-rotation) + (var(--paper-texture-is-flipped, 0) * 180deg)));
+    width: 100%;
+    z-index: -2;
+  }
+
+  &::after {
+    background-color: oklch(from var(--paper-background-colour) calc(l - 0.15) c h);
+    mask: functions.cache-bust-url("/assets/paper-texture.avif");
+    mask-position: var(--paper-texture-position, 50% 50%);
+    z-index: -1;
+  }
+
+  &--sticky-note-2 {
+    --paper-background-colour: var(--sticky-note-blue);
+    --paper-background-rotation: -1deg;
+    --paper-texture-position: 10% 50%;
+  }
+
+  &--sticky-note-3 {
+    --paper-background-colour: var(--sticky-note-pink);
+    --paper-background-rotation: 0.5deg;
+    --paper-texture-is-flipped: 1;
+    --paper-texture-position: 40% 50%;
+  }
+
+  &--sticky-note-4 {
+    --paper-background-colour: var(--sticky-note-orange);
+    --paper-background-rotation: 1.25deg;
+    --paper-texture-position: 40% 30%;
+  }
+
+  &--sticky-note-5 {
+    --paper-background-rotation: 0.5deg;
+    --paper-texture-position: 70% 20%;
+  }
+
+  &--sticky-note-6 {
+    --paper-background-colour: var(--sticky-note-green);
+    --paper-background-rotation: 0.25deg;
+    --paper-texture-is-flipped: 1;
+  }
+
+  &--sticky-note-7 {
+    --paper-background-colour: var(--sticky-note-blue);
+    --paper-background-rotation: -0.25deg;
+  }
+
+  &--sticky-note-8 {
+    --paper-background-colour: var(--sticky-note-red);
+    --paper-background-rotation: 1deg;
+    --paper-texture-is-flipped: 1;
+  }
+
+  &--sticky-note-9 {
+    --paper-background-colour: var(--sticky-note-orange);
+    --paper-background-rotation: -0.75deg;
+  }
+
+  &--sticky-note-10 {
+    --paper-texture-position: 20% 70%;
+    --paper-background-rotation: -0.25deg;
+  }
+
+  &--sticky-note-11 {
+    --paper-background-colour: var(--sticky-note-pink);
+    --paper-background-rotation: 0.5deg;
+    --paper-texture-position: 25% 50%;
+  }
+}

@@ -47,9 +47,15 @@ $colour-pink-500: oklch(69.24% 0.1765 1.25);
 $colour-pink-600: oklch(63.96% 0.1968 3.187);
 $colour-pink-700: oklch(58.81% 0.201 5.248);
 
-$colour-secondary-red: oklch(50.74% 0.156 7.49);
-$colour-secondary-red-600: oklch(46.20% 0.156 9.20);
-$colour-secondary-red-700: oklch(40.25% 0.156 11.83);
+// Sticky note colours are from
+// <https://www.post-it.com/3M/en_US/post-it/ideas/color/collections/>.
+
+$colour-sticky-note-blue: #4bd3f5;
+$colour-sticky-note-green: #93d265;
+$colour-sticky-note-orange: #ffad69;
+$colour-sticky-note-pink: #ffb9d2;
+$colour-sticky-note-red: #ff8a98;
+$colour-sticky-note-yellow: #fcf3ae;
 
 $content-widths: (
   default: 720px,

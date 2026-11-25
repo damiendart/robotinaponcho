@@ -12,4 +12,10 @@
       margin-block-end: variables.$base-line-height * -2.5;
     }
   }
+
+  &-x {
+    &-auto {
+      margin-inline: auto;
+    }
+  }
 }

@@ -30,13 +30,6 @@ title: 'Notes'
         called nowadays. An <a href="/notes/index.atom">Atom
         feed</a> is also available.</p>
 
-    <h2>Topics</h2>
-    <ul class="u-cluster">
-        {% for slug, name in categories %}
-            <li><a class="call-to-action-link call-to-action-link--smaller" href="#{{ slug }}">{{ name | smartypants }}</a></li>
-        {% endfor %}
-    </ul>
-
     {% for slug, name in categories %}
         <h2 id="{{ slug }}">{{ name }}</h2>
 

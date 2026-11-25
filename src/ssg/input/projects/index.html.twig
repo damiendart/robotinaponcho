@@ -105,10 +105,15 @@ title: 'Projects'
     }
 %}
 
+{% block head %}
+    {{ parent() }}
+    <link rel="preload" href="/assets/paper-texture.{{ site.releaseTimestamp }}.avif" as="image">
+{% endblock %}
+
 {% block content %}
     <dl class="project-list u-content__wider u-stack__1">
         {% for title, project in activeProjects %}
-            <div class="project-list__item u-stack u-stack--flex">
+            <div class="paper paper--sticky-note-{{ loop.index }} project-list__item u-stack u-stack--flex">
                 <dt class="u-stack__split"><strong><a href="{{ project.url }}">{{ title | widont }}</a></strong></dt>
                 <dd>{{ project.description | widont }}</dd>
             </div>

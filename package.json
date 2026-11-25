@@ -9,7 +9,7 @@
   "license": "MIT",
   "name": "robotinaponcho",
   "optionalDependencies": {
-    "assets": "github:damiendart/assets#01bbcb21e28c25f29636958180d4c26050efaca2"
+    "assets": "github:damiendart/assets#c6dc47c1859f7779831c99bd57da6bad1a1c9d3f"
   },
   "private": true
 }

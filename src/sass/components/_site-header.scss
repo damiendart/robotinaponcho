@@ -8,71 +8,22 @@
 @use "../variables";
 
 .site-header {
-  background: var(--site-header-background);
-  box-sizing: border-box;
-  color: var(--site-header-foreground);
-  padding: variables.$base-line-height var(--page-gutter);
-  position: relative;
-
   :where(a) {
     color: inherit;
     font-weight: bold;
     text-decoration-line: none;
   }
 
-  &__container.u-content__wider {
-    $width: functions.px-to-rem(map.get(variables.$content-widths, wider));
+  &__navigation-list {
+    --cluster-column-gap: #{variables.$base-line-height * 0.75};
+    --cluster-row-gap: #{variables.$base-line-height * 0.125};
 
-    align-items: center;
-    display: flex;
-    flex-wrap: wrap;
-    margin: 0 auto;
-
-    &::before {
-      content: "";
-      flex-grow: 666;
-      flex-basis: calc((#{$width * 0.75} - 100%) * 666);
-      height: math.div(variables.$base-line-height, 4);
-    }
-
-    & > * {
-      flex-grow: 1;
-    }
-  }
-
-  &__navigation {
-    &__list {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      gap: (variables.$base-line-height * 0.25) (variables.$base-line-height * 0.75);
-      justify-content: center;
-      list-style: none;
-      margin: 0;
-
-      &__item {
-        &--active {
-          position: relative;
-
-          &::after {
-            background: var(--base-background);
-            bottom: variables.$base-line-height * -1;
-            content: "";
-            display: block;
-            height: variables.$base-line-height * 0.25;
-            left: 0;
-            position: absolute;
-            width: 100%;
-          }
-        }
-      }
+    &__active {
+      // ...
     }
   }
 
   &__title {
-    order: -1;
-    text-align: center;
-
     a {
       display: inline-block;
       position: relative;

@@ -4,14 +4,9 @@
 
 @use "../variables";
 
-.cta-sharing {
-  flex-direction: row;
-  justify-content: center;
-  margin: (variables.$base-line-height * 3) auto 0;
-
-  &__heading {
-    font-weight: bold;
-    margin: 0;
-    text-align: center;
-  }
+.call-to-action {
+  background: var(--base-highlight);
+  font-weight: bold;
+  padding: (variables.$base-line-height * 0.5) variables.$base-line-height;
+  width: fit-content;
 }

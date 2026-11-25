@@ -3,6 +3,7 @@
 // please refer to the accompanying "LICENCE" file.
 
 @use "sass:math";
+@use "../functions";
 @use "../mixins";
 @use "../variables";
 
@@ -14,12 +15,7 @@
 
   &__item {
     background: var(--base-highlight);
-    border-radius: variables.$base-line-height * 0.125;
     padding: variables.$base-line-height * 0.75;
-
-    :where(a) {
-      text-decoration-line: none;
-    }
 
     dd {
       --u-stack-gap-multiplier: 0.5;

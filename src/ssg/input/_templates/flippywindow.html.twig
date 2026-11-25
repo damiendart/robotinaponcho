@@ -8,6 +8,11 @@
 
 {% set metaOpengraphImage = site.urlOrigin ~ '/projects/flippywindow/opengraph.' ~ site.releaseTimestamp ~ '.png' %}
 
+{% block head %}
+    {{ parent() }}
+    <link rel="preload" href="/assets/paper-texture.{{ site.releaseTimestamp }}.avif" as="image">
+{% endblock %}
+
 {% block content %}
     <p class="u-text-size-md">FlippyWindow is a simple Windows application that non-destructively flips any part of your screen, in real-time, and using minimal resources.</p>
     <img
@@ -27,8 +32,8 @@
         visual issues</a>.</p>
 
     <div class="u-stack u-stack__2">
-        <h2 class="u-text-centered">
-            <a class="call-to-action-link" href="https://www.robotinaponcho.net/projects/flippywindow/flippywindow-64-bit.zip">Download FlippyWindow&nbsp;1.0.0</a>
+        <h2 class="call-to-action paper paper--sticky-note-2 u-margin-x-auto u-text-centered">
+            <a href="https://www.robotinaponcho.net/projects/flippywindow/flippywindow-64-bit.zip">Download FlippyWindow&nbsp;1.0.0</a>
         </h2>
         <ul class="u-text-centered">
             <li><strong>It's free! Requires&nbsp;Windows&nbsp;8&nbsp;or&nbsp;later.</strong></li>
