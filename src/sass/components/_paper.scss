@@ -12,6 +12,7 @@
 
   background: none;
   color: variables.$colour-base-black;
+  isolation: isolate;
   position: relative;
 
   :where(a) {
